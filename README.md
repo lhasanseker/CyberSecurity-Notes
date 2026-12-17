@@ -1,92 +1,24 @@
+# Siber Güvenlik Notları
 
+Bilgi güvenliğinin temel kavramları, erişim denetimi ve savunma stratejileri üzerine Türkçe çalışma notları.
 
+## Okuma sırası
 
----
+1. [Siber güvenliğe giriş](CyberSecurity-Notes.md)
+2. [Bilgi güvenliği](Information_Security.md)
+3. [Bilgi güvenliği ve erişim denetimi](Information%20Security%20and%20Access%20Control.md)
+4. [Katmanlı güvenlik](Layering%20Security.md)
+5. [Güvenlik yönetişimi](Security_Governance_Notlari.md)
 
-CyberSecurity-Notes
+## Konu özeti
 
-Bu depo, siber güvenlik alanında öğrenilen bilgileri, notları ve önemli kavramları içermektedir.
+- **Temel kavramlar** — Gizlilik, bütünlük, erişilebilirlik, sosyal mühendislik, şifreleme, özetleme, kimlik doğrulama ve yetkilendirme.
+- **Ağ güvenliği** — Güvenlik duvarları, IDS/IPS sistemleri, VPN, proxy, DDoS ve araya girme saldırıları.
+- **Uygulama güvenliği** — Oltalama, SQL enjeksiyonu, XSS ve sıfırıncı gün açıkları.
+- **Savunma** — Güçlü şifreleme, iki faktörlü kimlik doğrulama, yazılım güncellemeleri ve yetkili sızma testleri.
 
-İçindekiler
+## Kaynaklar
 
-Giriş
+[OWASP Top 10](https://owasp.org/www-project-top-ten/) · [NIST Siber Güvenlik Çerçevesi](https://www.nist.gov/cyberframework) · [Kali Linux araçları](https://www.kali.org/tools/)
 
-Temel Kavramlar
-
-Ağ Güvenliği
-
-Saldırı Türleri
-
-Savunma Stratejileri
-
-Kaynaklar
-
-
-
----
-
-Giriş
-
-Bu repo, siber güvenlik konusundaki temel bilgileri kapsayan notları içermektedir. Güvenlik tehditlerini anlamak ve savunma stratejileri geliştirmek için hazırlanmıştır.
-
-Temel Kavramlar
-
-CIA Üçgeni (Gizlilik, Bütünlük, Erişilebilirlik)
-
-Sosyal Mühendislik
-
-Şifreleme (AES, RSA, Hashing)
-
-Kimlik Doğrulama ve Yetkilendirme
-
-
-Ağ Güvenliği
-
-Firewall ve IDS/IPS Sistemleri
-
-VPN ve Proxy Kullanımı
-
-Siber Tehditler (DDoS, Man-in-the-Middle)
-
-
-Saldırı Türleri
-
-Phishing (Oltalama)
-
-SQL Injection
-
-XSS (Cross-Site Scripting)
-
-Zero-Day Açıkları
-
-
-Savunma Stratejileri
-
-Güçlü Şifreleme Kullanımı
-
-İki Faktörlü Kimlik Doğrulama (2FA)
-
-Güncel Yazılım ve Yamalar
-
-Sızma Testleri (Penetration Testing)
-
-
-Kaynaklar
-
-OWASP Top 10
-
-NIST Siber Güvenlik Çerçevesi
-
-Kali Linux ve Güvenlik Araçları
-
-
-
----
-
-📌 Not: Bu depo, eğitim amaçlıdır. Bilgiler yalnızca etik ve yasal çerçevede kullanılmalıdır.
-
-
----
-
-
-
+Notlar eğitim amaçlıdır. Uygulamalı çalışmalar için yalnızca yetkili olduğunuz ortamları kullanın.
